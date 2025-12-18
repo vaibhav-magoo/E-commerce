@@ -1,0 +1,109 @@
+body{
+    font-family: 'Franklin Gothic Medium';
+}
+
+
+.listings-container{
+    display: flex;
+    flex-grow: 1 ;
+    padding-left: 10px;
+    padding-top: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 20px;
+
+
+}
+
+.listing-parent{
+    width: 150px;
+    background-color: white;
+    height: 230px;
+    margin-right: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px #7800006b;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid gray;
+}
+
+.listing-parent:hover {
+    animation: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+    cursor: auto;
+}
+
+.image-container {
+    flex: 3; /* Increased ratio to give the shoe more room */
+    position: relative; /* Essential for the shadow overlay */
+    overflow: hidden;
+}
+
+.image-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px 5px 0 0;
+    box-shadow: inset 0 0 2px #780000; /* Your inset shadow */
+    pointer-events: none;
+}
+
+.buy-buttons{
+    margin: 0px;
+    padding: 0px;
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    
+
+}
+
+.info {
+    margin-top: 0px;
+    padding: 0px;
+    flex: 2;
+    
+    flex-direction: row;
+    align-content: end;
+    
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the shoe fit perfectly without stretching */
+    display: block;
+}
+
+.name {
+    text-indent: 6px;
+}
+.price {
+    text-indent: 6px;
+}
+
+.addtocart , .buynow {
+    border: none;
+    margin: 0;
+    padding: 0;
+    width: 50%;
+    margin-bottom: 0;
+    height: 40px;
+    background-color: #c1121f;
+    color: wheat;
+    font-family: 'Franklin Gothic medium';
+    font-size: small ;
+
+}
+.addtocart:hover , .buynow:hover {
+    background-color: #780000 ;
+    cursor: pointer;
+
+}
+.buynow{
+    margin-left: 1px;
+}
